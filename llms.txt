@@ -5,5 +5,5 @@
 ## System Design Interview
 
 - [Ebook home](https://meghsohor.github.io/system-designs/): the ebook's start page.
-- [Guide for agents](https://meghsohor.github.io/system-designs/llms.txt): every page of the ebook, each with a one-line summary and a link to its markdown.
+- [Guide for agents](https://meghsohor.github.io/system-designs/llms.txt): the ebook's table of contents, with a link to each page's markdown.
 - [Full text](https://meghsohor.github.io/system-designs/llms-full.txt): all the notes in one file.
