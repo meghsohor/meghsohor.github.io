@@ -1,0 +1,9 @@
+# Meghsohor
+
+> Portfolio site. It also hosts the System Design Interview ebook: study notes for system design interviews, with a step-by-step framework, the ideas and tools behind it, and worked designs.
+
+## System Design Interview
+
+- [Ebook home](https://meghsohor.github.io/system-designs/): the ebook's start page.
+- [Guide for agents](https://meghsohor.github.io/system-designs/llms.txt): every page of the ebook, each with a one-line summary and a link to its markdown.
+- [Full text](https://meghsohor.github.io/system-designs/llms-full.txt): all the notes in one file.
